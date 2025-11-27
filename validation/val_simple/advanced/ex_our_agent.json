@@ -1,0 +1,136 @@
+{
+  "agent": "our_agent",
+  "metric": "EX",
+  "total_questions": 21,
+  "correct_answers": 11,
+  "accuracy": 0.5238,
+  "description": "Exact Match - comparación estrictamente literal",
+  "results": [
+    {
+      "question_id": "advanced_1",
+      "file": "001_advanced_unified_comparison.json",
+      "question": "Cuantos proveedores que iniciaron sus actividades en febrero del 2020 en adelante han firmado ordenes de servicio con la municipalidad distrital de los olivos, quiero el top 5 ordenados por la cantidad de ordenes de servicio y el monto total ordenes de servicio, considera buscar nombre silmares a la entidad contratante.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_2",
+      "file": "002_advanced_unified_comparison.json",
+      "question": "Proveedores que trabajan con más de 5 entidades diferentes, solo quiero los 10 primeros de mayor monto total. Dame las columnas de ruc_proveedor, nombre_proveedor, num_entidades y monto_total",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_3",
+      "file": "003_advanced_unified_comparison.json",
+      "question": "¿Cuáles son los proveedores más diversificados (trabajan con múltiples entidades) en 2023?, solo quiero 10 filas.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_4",
+      "file": "004_advanced_unified_comparison.json",
+      "question": "Dame las 10 empresas que han firmado más contratos en los años 2022, 2023 y 2024, solo quiero el nombre de la empresa, la cantidad de contratos y el monto total de los contratos.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_5",
+      "file": "005_advanced_unified_comparison.json",
+      "question": "Cuales son las 10 municipalidades que han firmado mayor numero de ordenes de servicio en el año 2024, solo quiero la entidad contratante, la cantidad de ordenes de servicio, el monto total de las ordenes de servicio y el monto medio de las ordenes de servicio.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_6",
+      "file": "006_advanced_unified_comparison.json",
+      "question": "Cuales son las 10 municipalidades que han firmado mayor numero de ordenes de servicio en el año 2024, pero quiero aquellas que tengan el 2 primeros digitos del ruc del proveedor en 10, solo quiero la entidad contratante, la cantidad de ordenes de servicio, el monto total de las ordenes de servicio y el monto medio de las ordenes de servicio.",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_7",
+      "file": "007_advanced_unified_comparison.json",
+      "question": "Cuales son las 10 municipalidades que han firmado mayor numero de ordenes de servicio en el año 2020, pero quiero aquellas que tengan el 2 primeros digitos del ruc del proveedor en 20, solo quiero la entidad contratante, la cantidad de ordenes de servicio, el monto total de las ordenes de servicio y el monto medio de las ordenes de servicio.",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_8",
+      "file": "008_advanced_unified_comparison.json",
+      "question": "Cuales son las 10 personas (aquellas cuyos 2 primeros digitos del ruc del proveedor sean 10) que han firmado mayor numero de ordenes de servicio en el año 2022, 2023 y 2024 con la 'MUNICIPALIDAD METROPOLITANA DE LIMA', solo quiero la ruc del proveedor, el nombre del proveedor, la cantidad de ordenes de servicio y el monto total de las ordenes de servicio.",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_9",
+      "file": "009_advanced_unified_comparison.json",
+      "question": "10 proveedores cuyos 2 primeros digitos del ruc del proveedor sean 10 con mayor crecimiento interanual",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_10",
+      "file": "010_advanced_unified_comparison.json",
+      "question": "10 proveedores cuyos 2 primeros digitos del ruc del proveedor sean 20 con mayor crecimiento interanual",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_11",
+      "file": "011_advanced_unified_comparison.json",
+      "question": "Dame los 5 proveedores de tipo persona juridica que han firmado mayor monto de ordenes de servicio.",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_12",
+      "file": "012_advanced_unified_comparison.json",
+      "question": "Dame la fecha de inicio de actividades de los 10 proveedores de tipo persona juridica que han firmado mayor monto de ordenes de servicio.",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_13",
+      "file": "013_advanced_unified_comparison.json",
+      "question": "Dame los estadisticos de los montos de los contratos y ordenes de servicio en 2023. Solo quiero el tipo de contrato, la cantidad, el monto promedio, la desviacion estandar, el monto minimo, el monto maximo, el percentil 25, la mediana, el percentil 75 y el percentil 95.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_14",
+      "file": "014_advanced_unified_comparison.json",
+      "question": "Dame los estadisticos de los montos de los contratos y ordenes de servicio en del proveedor IBM en el año 2021. Solo quiero el tipo de contrato, la cantidad, el monto promedio, la desviacion estandar, el monto minimo, el monto maximo, el percentil 25, la mediana, el percentil 75 y el percentil 95.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_15",
+      "file": "015_advanced_unified_comparison.json",
+      "question": "Dame los estadisticos de los montos de los contratos y ordenes de servicio en del proveedor IBM en los años 2021, 2022 y 2023. Solo quiero el tipo de contrato, la cantidad, el monto promedio, la desviacion estandar, el monto minimo, el monto maximo, el percentil 25, la mediana, el percentil 75 y el percentil 95.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_16",
+      "file": "016_advanced_unified_comparison.json",
+      "question": "Dame un ranking detallado con percentiles de proveedores que hayan contratado con la municipalidad distrital de los olivos en el año 2023. Quiero las columnas de tipo_contrato, cantidad, monto_promedio, desviacion_estandar, monto_minimo, monto_maximo, percentil_25, mediana, percentil_75 y percentil_95.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_17",
+      "file": "017_advanced_unified_comparison.json",
+      "question": "Dame un ranking detallado con percentiles de proveedores que hayan contratado con la municipalidad distrital de los olivos en los años 2021, 2022 y 2023. Quiero el tipo de contrato, la cantidad, el monto promedio, la desviacion estandar, el monto minimo, el monto maximo, el percentil 25, la mediana, el percentil 75 y el percentil 95.",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_18",
+      "file": "018_advanced_unified_comparison.json",
+      "question": "Dame un ranking detallado con percentiles de proveedores que hayan contratado con la municipalidad distrital de los olivos en los años 2021, 2022 y 2023. Quiero las columnas de tipo de contrato, la cantidad, el monto promedio, la desviacion estandar, el monto minimo, el monto maximo, el percentil 25, la mediana, el percentil 75 y el percentil 95. Considera usar un IN para los años.",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_19",
+      "file": "019_advanced_unified_comparison.json",
+      "question": "Dame los 10 proveedores que trabajan con más de 5 entidades diferentes",
+      "ex_score": 1
+    },
+    {
+      "question_id": "advanced_20",
+      "file": "020_advanced_unified_comparison.json",
+      "question": "Dame los 10 proveedores que trabajan con más de 5 entidades diferentes, considera buscar nombre silmares a la entidad contratante. pero solo considera las entidades que contengan la palabra \"MUNICIPALIDAD\" en su nombre.",
+      "ex_score": 0
+    },
+    {
+      "question_id": "advanced_21",
+      "file": "021_advanced_unified_comparison.json",
+      "question": "Cuantos proveedores que iniciaron sus actividades en febrero del 2021 en adelante han firmado ordenes de servicio con la municipalidad distrital de los olivos, quiero el top 15 ordenados por la cantidad de ordenes de servicio y el monto total ordenes de servicio, considera buscar nombre silmares a la entidad contratante.",
+      "ex_score": 0
+    }
+  ]
+}

@@ -1,0 +1,310 @@
+{
+  "agent": "our_agent",
+  "metric": "EX",
+  "total_questions": 50,
+  "correct_answers": 42,
+  "accuracy": 0.84,
+  "description": "Exact Match - comparación estrictamente literal",
+  "results": [
+    {
+      "question_id": "basic_1",
+      "file": "001_basic_unified_comparison.json",
+      "question": "¿Cuál es el nombre del proveedor del proveedor con ruc 20100070970?",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_2",
+      "file": "002_basic_unified_comparison.json",
+      "question": "Cual es la cantidad de personas naturales y juridicas disponibles?",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_3",
+      "file": "003_basic_unified_comparison.json",
+      "question": "Cuanto monto girado tiene Petroperu en total en todos estos años?, dame el nombre del proveedor y el monto girado",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_4",
+      "file": "004_basic_unified_comparison.json",
+      "question": "Cuanto monto girado tiene el BCP en total en todos estos años?",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_5",
+      "file": "005_basic_unified_comparison.json",
+      "question": "Cuantas empresas hay en la base de datos?",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_6",
+      "file": "006_basic_unified_comparison.json",
+      "question": "Dame la cantidad de empresas por tipo de contribuyente",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_7",
+      "file": "007_basic_unified_comparison.json",
+      "question": "¿Cuál es el monto girado del proveedor con RUC 20537321190?, quiero el ruc, el nombre del proveedor y el monto girado",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_8",
+      "file": "008_basic_unified_comparison.json",
+      "question": "¿Cuál es el ruc del proveedor con nombre AIDECA-PERU?",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_9",
+      "file": "009_basic_unified_comparison.json",
+      "question": "Dame los 10 proveedores con mayor monto girado, quiero las columnas ruc_proveedor, nombre_proveedor y monto_total ordenado por monto_total de forma descendente",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_10",
+      "file": "010_basic_unified_comparison.json",
+      "question": "Dame los 10 proveedores persona natural con mayor monto girado, quiero las columnas ruc_proveedor, nombre_proveedor y monto_total ordenado por monto_total de forma descendente",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_11",
+      "file": "011_basic_unified_comparison.json",
+      "question": "Cual es el nombre del proveedor con RUC 20552312814, quiero las columnas ruc_proveedor, nombre_proveedor y monto_girado",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_12",
+      "file": "012_basic_unified_comparison.json",
+      "question": "Dame las 10 empresas con mayor monto girado que iniciaron sus actividades en 1990, quiero ruc_proveedor, nombre_proveedor, monto_girado y fecha_de_inicio_de_actividades",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_13",
+      "file": "013_basic_unified_comparison.json",
+      "question": "Dame la cantidad de empresas que son  de tipo contribuyente SOCIEDAD ANONIMA",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_14",
+      "file": "014_basic_unified_comparison.json",
+      "question": "Dame la cantidad de empresas que son SOCIEDAD ANONIMA",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_15",
+      "file": "015_basic_unified_comparison.json",
+      "question": "Dame las 3 empresas con mayor monto girado que es de tipo contribuyente sociedad anonima, quiero ruc_proveedor, nombre_proveedor y total_monto",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_16",
+      "file": "016_basic_unified_comparison.json",
+      "question": "Cuanto monto girado tiene el BBVA en total en todos estos años?",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_17",
+      "file": "017_basic_unified_comparison.json",
+      "question": "Dame el nombre de la empresas y el monto girado de las empresas que tengan en su nombre SUPERMERCADO",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_18",
+      "file": "018_basic_unified_comparison.json",
+      "question": "Dame los 20 proveedores con menor monto girado, dame el ruc_proveedor, nombre_proveedor y monto_total con ordenado por monto_total de forma ascendente",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_19",
+      "file": "019_basic_unified_comparison.json",
+      "question": "Dame los 10 proveedores con mayor monto girado que iniciaron sus actividades en 2001, dame el ruc_proveedor, nombre_proveedor y monto_total con ordenado por monto_total de forma descendente",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_20",
+      "file": "020_basic_unified_comparison.json",
+      "question": "Dame los 5 proveedores con menor monto girado que iniciaron sus actividades en 2002, dame el nombre de la empresa, el ruc, la fecha de inicio de actividades y el monto girado",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_21",
+      "file": "021_basic_unified_comparison.json",
+      "question": "Dame el ruc, la fecha de inicio de actividades y el monto girado del proveedor que se llama BANCO DE CREDITO DEL PERU, dame las columnas ruc_proveedor, fecha_de_inicio_de_actividades y monto_girado",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_22",
+      "file": "022_basic_unified_comparison.json",
+      "question": "Cual es el nombre del proveedor con RUC 20552312814, quiero el ruc, el nombre del proveedor, el monto girado y la fecha de inicio de actividades",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_23",
+      "file": "023_basic_unified_comparison.json",
+      "question": "Dame la cantidad de empresas que son  de tipo contribuyente INSTITUCIONES PUBLICAS",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_24",
+      "file": "024_basic_unified_comparison.json",
+      "question": "Dame la cantidad y el monto de empresas que son  de tipo contribuyente INSTITUCIONES PUBLICAS",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_25",
+      "file": "025_basic_unified_comparison.json",
+      "question": "Dame el tipo de contribuyente, la cantidad y el monto de empresas que son  de tipo contribuyente INSTITUCIONES PUBLICAS y SOCIEDAD ANONIMA",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_26",
+      "file": "026_basic_unified_comparison.json",
+      "question": "Cuantos contratos y ordenes de servicio tiene el ruc 20100128218",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_27",
+      "file": "027_basic_unified_comparison.json",
+      "question": "Cuantos contratos y ordenes de servicio tiene el ruc 20100030595",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_28",
+      "file": "028_basic_unified_comparison.json",
+      "question": "Cuantos contratos y ordenes de servicio tiene el ruc 20100127670, quiero las columnas proveedor, tipo_contrato y cantidad",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_29",
+      "file": "029_basic_unified_comparison.json",
+      "question": "Cuantos contratos y ordenes de servicio tiene el ruc 20379719440, quiero las columnas proveedor, tipo_contrato y cantidad",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_30",
+      "file": "030_basic_unified_comparison.json",
+      "question": "Dame el conteo por objeto contrato de los contratos y ordenes de servicio, debe ser un ranking descendente de todos los tipos de objetos contrato",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_31",
+      "file": "031_basic_unified_comparison.json",
+      "question": "Cuanto monto girado tiene el proveedor con RUC 20331898008",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_32",
+      "file": "032_basic_unified_comparison.json",
+      "question": "Cuanto monto girado tiene el proveedor el proveedor LUZ DEL SUR S.A.A., dame las columnas de ruc_proveedor, nombre_proveedor y monto_girado",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_33",
+      "file": "033_basic_unified_comparison.json",
+      "question": "Cuanto monto girado tiene el proveedor con RUC 20331898008, quiero todas las columnas que tengas disponibles",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_34",
+      "file": "034_basic_unified_comparison.json",
+      "question": "Cual es el nombre, la fecha de inicio de actividades y el monto girado del proveedor con RUC 20543254798",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_35",
+      "file": "035_basic_unified_comparison.json",
+      "question": "Quiero la informacion de que tengas disponibles en la tabla transparencia del proveedor con RUC 20543254798",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_36",
+      "file": "036_basic_unified_comparison.json",
+      "question": "Cual es la fecha de inicio de actividades del proveedor con RUC 20483851171",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_37",
+      "file": "037_basic_unified_comparison.json",
+      "question": "Cual es la fecha de inicio de actividades y nombre del proveedor con RUC 20483851171",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_38",
+      "file": "038_basic_unified_comparison.json",
+      "question": "Cual es el nombre del proveedor con RUC 10100116826",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_39",
+      "file": "039_basic_unified_comparison.json",
+      "question": "Cual es el nombre del proveedor con RUC 20610075615",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_40",
+      "file": "040_basic_unified_comparison.json",
+      "question": "Cual es el nombre del proveedor con RUC 20100117526",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_41",
+      "file": "041_basic_unified_comparison.json",
+      "question": "Dame el conteo por objeto contrato, montos de los contratos y ordenes de servicio, debe ser un ranking descendente del todos los tipos de objetos contrato, limitalo a 3 de los mas grandes",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_42",
+      "file": "042_basic_unified_comparison.json",
+      "question": "Dame el conteo por objeto contrato, montos de los contratos y ordenes de servicio, debe ser un ranking descendente del todos los tipos de objetos contrato, limitalo a los 3 más grandes por cantidad",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_43",
+      "file": "043_basic_unified_comparison.json",
+      "question": "Dame el conteo por objeto contrato, montos de los contratos y ordenes de servicio, debe ser un ranking descendente del todos los tipos de objetos contrato, limitalo a los 3 más grandes por cantidad, quiero las columnas objeto_contrato, cantidad y monto",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_44",
+      "file": "044_basic_unified_comparison.json",
+      "question": "Dame la cantidad empresas que tienen objeto contrato BIEN y entidad contratante MUNICIPALIDAD DISTRITAL DE PARACAS, quiero la cantidad y el monto total",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_45",
+      "file": "045_basic_unified_comparison.json",
+      "question": "Dame la cantidad de empresas y el monto total de los contratos y ordenes de servicio que tienen objeto contrato BIEN y entidad contratante MUNICIPALIDAD DISTRITAL DE PARACAS, quiero las columnas cantidad y monto",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_46",
+      "file": "046_basic_unified_comparison.json",
+      "question": "Dame la cantidad de contratos y ordenes de servicio que tiene el proveedor 20100053455 con entidad contratante MUNICIPALIDAD DISTRITAL DE PARACAS, quiero las columnas cantidad y monto",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_47",
+      "file": "047_basic_unified_comparison.json",
+      "question": "¿Cuál es la cantidad de contratos y órdenes de servicio del proveedor con RUC 20100053455 con la entidad contratante MUNICIPALIDAD DISTRITAL DE PARACAS, y cuál es el monto total correspondiente?, quiero las columnas cantidad y monto",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_48",
+      "file": "048_basic_unified_comparison.json",
+      "question": "Dame el monto total de los contratos y ordenes de servicio por moneda, quiero las columnas moneda y monto ordenado por monto de forma descendente por monto",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_49",
+      "file": "049_basic_unified_comparison.json",
+      "question": "Dame el monto total y cantidad de los contratos y ordenes de servicio por moneda, quiero las columnas moneda, cantidad y monto",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_50",
+      "file": "050_basic_unified_comparison.json",
+      "question": "¿Cuál es la moneda que tiene más contratos y ordenes de servicio?, quiero las columnas de moneda y cantidad",
+      "ex_score": 1
+    }
+  ]
+}

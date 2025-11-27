@@ -1,0 +1,50 @@
+1,basic,¿Cuál es el nombre del proveedor del proveedor con ruc 20100070970?,001_basic_unified_comparison.json,2025-09-07T23:25:30.891241
+2,basic,Cual es la cantidad de personas naturales y juridicas disponibles?,002_basic_unified_comparison.json,2025-09-07T23:33:23.882174
+3,basic,Cuanto monto girado tiene Petroperu en total en todos estos años?,003_basic_unified_comparison.json,2025-09-09T21:29:30.906735
+4,basic,Cuanto monto girado tiene el BCP en total en todos estos años?,004_basic_unified_comparison.json,2025-09-09T21:45:34.167189
+5,basic,Cuantas empresas hay en la base de datos?,005_basic_unified_comparison.json,2025-09-10T05:02:24.477640
+6,basic,Dame la cantidad de empresas por tipo de contribuyente,006_basic_unified_comparison.json,2025-09-10T05:05:06.118290
+7,basic,¿Cuál es el monto girado del proveedor con RUC 20537321190?,007_basic_unified_comparison.json,2025-09-10T05:07:38.887671
+8,basic,¿Cuál es el ruc del proveedor con nombre AIDECA-PERU?,008_basic_unified_comparison.json,2025-09-10T05:11:39.977294
+9,basic,Dame los 10 proveedores con mayor monto girado,009_basic_unified_comparison.json,2025-09-10T05:15:49.505575
+10,basic,Dame los 10 proveedores persona natural con mayor monto girado,010_basic_unified_comparison.json,2025-09-10T05:21:40.744032
+11,basic,Cual es el nombre del proveedor con RUC 20552312814,011_basic_unified_comparison.json,2025-09-10T05:29:25.915904
+12,basic,Dame las 10 empresas con mayor monto girado que iniciaron sus actividades en 1990,012_basic_unified_comparison.json,2025-09-10T05:36:00.913322
+13,basic,Dame la cantidad de empresas que son  de tipo contribuyente SOCIEDAD ANONIMA,013_basic_unified_comparison.json,2025-09-10T05:45:46.455043
+14,basic,Dame la cantidad de empresas que son SOCIEDAD ANONIMA,014_basic_unified_comparison.json,2025-09-10T05:46:59.139534
+15,basic,Dame las 3 empresas con mayor monto girado que es de tipo contribuyente sociedad anonima,015_basic_unified_comparison.json,2025-09-10T05:53:15.561959
+16,basic,Cuanto monto girado tiene el BBVA en total en todos estos años?,016_basic_unified_comparison.json,2025-09-10T06:10:26.537396
+17,basic,Dame el nombre de la empresas y el monto girado de las empresas que tengan en su nombre SUPERMERCADO,017_basic_unified_comparison.json,2025-09-10T06:16:30.954694
+18,basic,Dame los 20 proveedores con menor monto girado,018_basic_unified_comparison.json,2025-09-10T06:18:43.929605
+19,basic,Dame los 10 proveedores con mayor monto girado que iniciaron sus actividades en 2001,019_basic_unified_comparison.json,2025-09-10T06:25:02.347117
+20,basic,"Dame los 5 proveedores con menor monto girado que iniciaron sus actividades en 2002, dame el nombre de la empresa, el ruc, la fecha de inicio de actividades y el monto girado",020_basic_unified_comparison.json,2025-09-10T06:35:45.191685
+21,basic,"Dame el ruc, la fecha de inicio de actividades y el monto girado del proveedor que se llama BANCO DE CREDITO DEL PERU",021_basic_unified_comparison.json,2025-09-10T06:41:07.283497
+22,basic,"Cual es el nombre del proveedor con RUC 20552312814, quiero el ruc, el nombre del proveedor, el monto girado y la fecha de inicio de actividades",022_basic_unified_comparison.json,2025-09-10T06:43:31.190110
+23,basic,Dame la cantidad de empresas que son  de tipo contribuyente INSTITUCIONES PUBLICAS,023_basic_unified_comparison.json,2025-09-10T06:49:05.444753
+24,basic,Dame la cantidad y el monto de empresas que son  de tipo contribuyente INSTITUCIONES PUBLICAS,024_basic_unified_comparison.json,2025-09-10T06:49:39.162633
+25,basic,"Dame el tipo de contribuyente, la cantidad y el monto de empresas que son  de tipo contribuyente INSTITUCIONES PUBLICAS y SOCIEDAD ANONIMA",025_basic_unified_comparison.json,2025-09-10T06:52:49.774760
+26,basic,Cuantos contratos y ordenes de servicio tiene el ruc 20100128218,026_basic_unified_comparison.json,2025-09-11T03:07:31.059330
+27,basic,Cuantos contratos y ordenes de servicio tiene el ruc 20100030595,027_basic_unified_comparison.json,2025-09-11T03:10:30.401569
+28,basic,"Cuantos contratos y ordenes de servicio tiene el ruc 20100127670, quiero las columnas proveedor, tipo_contrato y cantidad",028_basic_unified_comparison.json,2025-09-11T03:11:33.239855
+29,basic,"Cuantos contratos y ordenes de servicio tiene el ruc 20379719440, quiero las columnas proveedor, tipo_contrato y cantidad",029_basic_unified_comparison.json,2025-09-11T03:12:15.083079
+30,basic,"Dame el conteo por objeto contrato de los contratos y ordenes de servicio, debe ser un ranking descendente de todos los tipos de objetos contrato",030_basic_unified_comparison.json,2025-09-11T03:14:12.749425
+31,basic,Cuanto monto girado tiene el proveedor con RUC 20331898008,031_basic_unified_comparison.json,2025-09-11T03:25:12.664670
+32,basic,Cuanto monto girado tiene el proveedor el proveedor LUZ DEL SUR S.A.A.,032_basic_unified_comparison.json,2025-09-11T03:26:42.753399
+33,basic,"Cuanto monto girado tiene el proveedor con RUC 20331898008, quiero todas las columnas que tengas disponibles",033_basic_unified_comparison.json,2025-09-11T03:27:42.781116
+34,basic,"Cual es el nombre, la fecha de inicio de actividades y el monto girado del proveedor con RUC 20543254798",034_basic_unified_comparison.json,2025-09-11T03:29:54.273446
+35,basic,Quiero la informacion de que tengas disponibles en la tabla transparencia del proveedor con RUC 20543254798,035_basic_unified_comparison.json,2025-09-11T03:33:12.595281
+36,basic,Cual es la fecha de inicio de actividades del proveedor con RUC 20483851171,036_basic_unified_comparison.json,2025-09-11T03:51:06.540383
+37,basic,Cual es la fecha de inicio de actividades y nombre del proveedor con RUC 20483851171,037_basic_unified_comparison.json,2025-09-11T03:56:48.407015
+38,basic,Cual es el nombre del proveedor con RUC 10100116826,038_basic_unified_comparison.json,2025-09-11T03:57:42.583152
+39,basic,Cual es el nombre del proveedor con RUC 20610075615,039_basic_unified_comparison.json,2025-09-11T04:03:14.176570
+40,basic,Cual es el nombre del proveedor con RUC 20100117526,040_basic_unified_comparison.json,2025-09-11T04:03:38.672314
+41,basic,"Dame el conteo por objeto contrato, montos de los contratos y ordenes de servicio, debe ser un ranking descendente del todos los tipos de objetos contrato, limitalo a 3 de los mas grandes",041_basic_unified_comparison.json,2025-09-11T08:52:45.462961
+42,basic,"Dame el conteo por objeto contrato, montos de los contratos y ordenes de servicio, debe ser un ranking descendente del todos los tipos de objetos contrato, limitalo a los 3 más grandes por cantidad",042_basic_unified_comparison.json,2025-09-11T08:54:48.097948
+43,basic,"Dame el conteo por objeto contrato, montos de los contratos y ordenes de servicio, debe ser un ranking descendente del todos los tipos de objetos contrato, limitalo a los 3 más grandes por cantidad, quiero las columnas objeto_contrato, cantidad y monto",043_basic_unified_comparison.json,2025-09-11T08:55:20.789922
+44,basic,"Dame la cantidad empresas que tienen objeto contrato BIEN y entidad contratante MUNICIPALIDAD DISTRITAL DE PARACAS, quiero la cantidad y el monto total",044_basic_unified_comparison.json,2025-09-12T08:51:03.512190
+45,basic,Dame la cantidad de empresas y el monto total de los contratos y ordenes de servicio que tienen objeto contrato BIEN y entidad contratante MUNICIPALIDAD DISTRITAL DE PARACAS,045_basic_unified_comparison.json,2025-09-12T08:52:09.641098
+46,basic,Dame la cantidad de contratos y ordenes de servicio que tiene el proveedor 20100053455 con entidad contratante MUNICIPALIDAD DISTRITAL DE PARACAS,046_basic_unified_comparison.json,2025-09-12T08:58:15.320143
+47,basic,"¿Cuál es la cantidad de contratos y órdenes de servicio del proveedor con RUC 20100053455 con la entidad contratante MUNICIPALIDAD DISTRITAL DE PARACAS, y cuál es el monto total correspondiente?",047_basic_unified_comparison.json,2025-09-12T09:01:36.496067
+48,basic,"Dame el monto total de los contratos y ordenes de servicio por moneda, quiero las columnas moneda y monto",048_basic_unified_comparison.json,2025-09-12T09:08:00.295460
+49,basic,Dame el monto total y cantidad de los contratos y ordenes de servicio por moneda,049_basic_unified_comparison.json,2025-09-12T09:09:02.943145
+50,basic,¿Cuál es la moneda que tiene más contratos y ordenes de servicio?,050_basic_unified_comparison.json,2025-09-12T09:12:30.154655
