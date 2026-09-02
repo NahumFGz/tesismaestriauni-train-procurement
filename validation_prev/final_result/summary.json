@@ -1,0 +1,242 @@
+{
+  "all": {
+    "ex": {
+      "our_agent": {
+        "accuracy": 0.6976744186046512,
+        "bootstrap_mean": 0.6967790697674417,
+        "bootstrap_std": 0.07016945320673042,
+        "ci_95": [
+          0.5581395348837209,
+          0.8372093023255814
+        ]
+      },
+      "baseline_agent_simple": {
+        "accuracy": 0.6046511627906976,
+        "bootstrap_mean": 0.6040232558139534,
+        "bootstrap_std": 0.07261726496807783,
+        "ci_95": [
+          0.46511627906976744,
+          0.7441860465116279
+        ]
+      },
+      "baseline_template": {
+        "accuracy": 0.5116279069767442,
+        "bootstrap_mean": 0.5136511627906978,
+        "bootstrap_std": 0.07710426800731081,
+        "ci_95": [
+          0.37209302325581395,
+          0.6511627906976745
+        ]
+      }
+    },
+    "flex": {
+      "our_agent": {
+        "accuracy": 0.8372093023255814,
+        "bootstrap_mean": 0.8365813953488371,
+        "bootstrap_std": 0.05623037966811477,
+        "ci_95": [
+          0.7209302325581395,
+          0.9302325581395349
+        ]
+      },
+      "baseline_agent_simple": {
+        "accuracy": 0.7209302325581395,
+        "bootstrap_mean": 0.7208139534883721,
+        "bootstrap_std": 0.06697906568974094,
+        "ci_95": [
+          0.5813953488372093,
+          0.8372093023255814
+        ]
+      },
+      "baseline_template": {
+        "accuracy": 0.5813953488372093,
+        "bootstrap_mean": 0.5827558139534883,
+        "bootstrap_std": 0.07662103491082485,
+        "ci_95": [
+          0.4186046511627907,
+          0.7209302325581395
+        ]
+      }
+    }
+  },
+  "basic": {
+    "ex": {
+      "our_agent": {
+        "accuracy": 0.8333,
+        "bootstrap_mean": 0.8344583333333334,
+        "bootstrap_std": 0.11065831262394062,
+        "ci_95": [
+          0.5833333333333334,
+          1.0
+        ]
+      },
+      "baseline_agent_simple": {
+        "accuracy": 0.8333,
+        "bootstrap_mean": 0.8338333333333332,
+        "bootstrap_std": 0.10903503514416313,
+        "ci_95": [
+          0.5833333333333334,
+          1.0
+        ]
+      },
+      "baseline_template": {
+        "accuracy": 0.75,
+        "bootstrap_mean": 0.7508333333333334,
+        "bootstrap_std": 0.12427288521636569,
+        "ci_95": [
+          0.5,
+          1.0
+        ]
+      }
+    },
+    "flex": {
+      "our_agent": {
+        "accuracy": 1.0,
+        "bootstrap_mean": 1.0,
+        "bootstrap_std": 0.0,
+        "ci_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "baseline_agent_simple": {
+        "accuracy": 0.9167,
+        "bootstrap_mean": 0.9154583333333333,
+        "bootstrap_std": 0.07963849528058371,
+        "ci_95": [
+          0.75,
+          1.0
+        ]
+      },
+      "baseline_template": {
+        "accuracy": 0.9167,
+        "bootstrap_mean": 0.917,
+        "bootstrap_std": 0.0785274191321449,
+        "ci_95": [
+          0.75,
+          1.0
+        ]
+      }
+    }
+  },
+  "intermediate": {
+    "ex": {
+      "our_agent": {
+        "accuracy": 0.9,
+        "bootstrap_mean": 0.9017500000000002,
+        "bootstrap_std": 0.09466751026619429,
+        "ci_95": [
+          0.7,
+          1.0
+        ]
+      },
+      "baseline_agent_simple": {
+        "accuracy": 0.7,
+        "bootstrap_mean": 0.6959000000000001,
+        "bootstrap_std": 0.14454476815160072,
+        "ci_95": [
+          0.4,
+          0.9
+        ]
+      },
+      "baseline_template": {
+        "accuracy": 0.5,
+        "bootstrap_mean": 0.5013500000000001,
+        "bootstrap_std": 0.15723605661552315,
+        "ci_95": [
+          0.2,
+          0.8
+        ]
+      }
+    },
+    "flex": {
+      "our_agent": {
+        "accuracy": 1.0,
+        "bootstrap_mean": 1.0,
+        "bootstrap_std": 0.0,
+        "ci_95": [
+          1.0,
+          1.0
+        ]
+      },
+      "baseline_agent_simple": {
+        "accuracy": 0.8,
+        "bootstrap_mean": 0.7975,
+        "bootstrap_std": 0.12595137950812607,
+        "ci_95": [
+          0.5,
+          1.0
+        ]
+      },
+      "baseline_template": {
+        "accuracy": 0.5,
+        "bootstrap_mean": 0.5029499999999999,
+        "bootstrap_std": 0.15923660854213142,
+        "ci_95": [
+          0.2,
+          0.8
+        ]
+      }
+    }
+  },
+  "advanced": {
+    "ex": {
+      "our_agent": {
+        "accuracy": 0.5238,
+        "bootstrap_mean": 0.5247380952380953,
+        "bootstrap_std": 0.10839082461942065,
+        "ci_95": [
+          0.3333333333333333,
+          0.7142857142857143
+        ]
+      },
+      "baseline_agent_simple": {
+        "accuracy": 0.4286,
+        "bootstrap_mean": 0.42530952380952375,
+        "bootstrap_std": 0.10764230416643127,
+        "ci_95": [
+          0.23809523809523808,
+          0.6666666666666666
+        ]
+      },
+      "baseline_template": {
+        "accuracy": 0.381,
+        "bootstrap_mean": 0.38371428571428573,
+        "bootstrap_std": 0.10634769484829695,
+        "ci_95": [
+          0.19047619047619047,
+          0.5726190476190411
+        ]
+      }
+    },
+    "flex": {
+      "our_agent": {
+        "accuracy": 0.6667,
+        "bootstrap_mean": 0.6673095238095237,
+        "bootstrap_std": 0.1012766327896339,
+        "ci_95": [
+          0.47619047619047616,
+          0.8571428571428571
+        ]
+      },
+      "baseline_agent_simple": {
+        "accuracy": 0.5714,
+        "bootstrap_mean": 0.5702142857142856,
+        "bootstrap_std": 0.10756899120323071,
+        "ci_95": [
+          0.3333333333333333,
+          0.7619047619047619
+        ]
+      },
+      "baseline_template": {
+        "accuracy": 0.4286,
+        "bootstrap_mean": 0.4323095238095238,
+        "bootstrap_std": 0.11076253684870621,
+        "ci_95": [
+          0.19047619047619047,
+          0.6666666666666666
+        ]
+      }
+    }
+  }
+}

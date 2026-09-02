@@ -1,0 +1,82 @@
+{
+  "agent": "our_agent",
+  "metric": "EX",
+  "total_questions": 12,
+  "correct_answers": 10,
+  "accuracy": 0.8333,
+  "description": "Exact Match - comparación estrictamente literal",
+  "results": [
+    {
+      "question_id": "basic_2",
+      "file": "002_basic_unified_comparison.json",
+      "question": "Cual es la cantidad de personas naturales y juridicas disponibles?",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_6",
+      "file": "006_basic_unified_comparison.json",
+      "question": "Dame la cantidad de empresas por tipo de contribuyente",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_9",
+      "file": "009_basic_unified_comparison.json",
+      "question": "Dame los 10 proveedores con mayor monto girado, quiero las columnas ruc_proveedor, nombre_proveedor y monto_total ordenado por monto_total de forma descendente",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_13",
+      "file": "013_basic_unified_comparison.json",
+      "question": "Dame la cantidad de empresas que son  de tipo contribuyente SOCIEDAD ANONIMA",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_19",
+      "file": "019_basic_unified_comparison.json",
+      "question": "Dame los 10 proveedores con mayor monto girado que iniciaron sus actividades en 2001, dame el ruc_proveedor, nombre_proveedor y monto_total con ordenado por monto_total de forma descendente",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_20",
+      "file": "020_basic_unified_comparison.json",
+      "question": "Dame los 5 proveedores con menor monto girado que iniciaron sus actividades en 2002, dame el nombre de la empresa, el ruc, la fecha de inicio de actividades y el monto girado",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_23",
+      "file": "023_basic_unified_comparison.json",
+      "question": "Dame la cantidad de empresas que son  de tipo contribuyente INSTITUCIONES PUBLICAS",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_25",
+      "file": "025_basic_unified_comparison.json",
+      "question": "Dame el tipo de contribuyente, la cantidad y el monto de empresas que son  de tipo contribuyente INSTITUCIONES PUBLICAS y SOCIEDAD ANONIMA",
+      "ex_score": 0
+    },
+    {
+      "question_id": "basic_28",
+      "file": "028_basic_unified_comparison.json",
+      "question": "Cuantos contratos y ordenes de servicio tiene el ruc 20100127670, quiero las columnas proveedor, tipo_contrato y cantidad",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_34",
+      "file": "034_basic_unified_comparison.json",
+      "question": "Cual es el nombre, la fecha de inicio de actividades y el monto girado del proveedor con RUC 20543254798",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_38",
+      "file": "038_basic_unified_comparison.json",
+      "question": "Cual es el nombre del proveedor con RUC 10100116826",
+      "ex_score": 1
+    },
+    {
+      "question_id": "basic_50",
+      "file": "050_basic_unified_comparison.json",
+      "question": "¿Cuál es la moneda que tiene más contratos y ordenes de servicio?, quiero las columnas de moneda y cantidad",
+      "ex_score": 1
+    }
+  ]
+}

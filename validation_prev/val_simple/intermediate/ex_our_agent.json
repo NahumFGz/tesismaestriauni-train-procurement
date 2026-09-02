@@ -1,0 +1,70 @@
+{
+  "agent": "our_agent",
+  "metric": "EX",
+  "total_questions": 10,
+  "correct_answers": 9,
+  "accuracy": 0.9,
+  "description": "Exact Match - comparación estrictamente literal",
+  "results": [
+    {
+      "question_id": "intermediate_2",
+      "file": "002_intermediate_unified_comparison.json",
+      "question": "¿Qué moneda tiene más contratos y ordenes de servicio en la entidad contratante MUNICIPALIDAD DISTRITAL DE TORATA?, quiero las columnas moneda, cantidad_contratos_ordenes, monto_total, cantidad_contratos y cantidad_ordenes_servicio",
+      "ex_score": 1
+    },
+    {
+      "question_id": "intermediate_6",
+      "file": "006_intermediate_unified_comparison.json",
+      "question": "¿Qué proveedores trabajan exclusivamente con el MINISTERIO DE SALUD?, quiero los 10 primeros, agrega la cantidad y el monto total de los contratos y el monto de ordenes de servicio, las columnas deben ser ruc_proveedor, nombre_proveedor, cantidad_contratos_ordenes, monto_total_contratos, monto_total_ordenes_servicio, monto_total_general",
+      "ex_score": 1
+    },
+    {
+      "question_id": "intermediate_19",
+      "file": "019_intermediate_unified_comparison.json",
+      "question": "Contratos y ordenes de servicio del proveedor 'IBM DEL PERU S A C' en 2008, quiero las columnas nombre_proveedor, entidad_contratante, tipo_contrato, objeto_contrato, fecha_inicio, moneda, monto",
+      "ex_score": 1
+    },
+    {
+      "question_id": "intermediate_20",
+      "file": "020_intermediate_unified_comparison.json",
+      "question": "Contratos y ordenes de servicio del proveedor 'CESEL S A' en 2007, quiero las columnas nombre_proveedor, entidad_contratante, tipo_contrato, objeto_contrato, fecha_inicio, moneda, monto",
+      "ex_score": 1
+    },
+    {
+      "question_id": "intermediate_23",
+      "file": "023_intermediate_unified_comparison.json",
+      "question": "Alguna vez el PODER JUDICIAL contrato o generó una orden de servicio consigo mismo?, dame las columnas tipo_contrato, monto y total_contratos_ordenes",
+      "ex_score": 1
+    },
+    {
+      "question_id": "intermediate_25",
+      "file": "025_intermediate_unified_comparison.json",
+      "question": "En el 2008 algun proveedor contrato o genero una orden de servicio consigo mismo?, quiero todas las columnas disponibles",
+      "ex_score": 1
+    },
+    {
+      "question_id": "intermediate_28",
+      "file": "028_intermediate_unified_comparison.json",
+      "question": "Cuanto son los contratos de BANCO DE LA NACION por trimestre en 2023?, solo quiero el trimestre, el tipo de contrato, el monto acumulado y la cantidad de contratos",
+      "ex_score": 1
+    },
+    {
+      "question_id": "intermediate_34",
+      "file": "034_intermediate_unified_comparison.json",
+      "question": "Con que entidades ha firmado mas ordenes de servicio el proveedor 'IBM DEL PERU S A C', quiero el top 3?",
+      "ex_score": 1
+    },
+    {
+      "question_id": "intermediate_38",
+      "file": "038_intermediate_unified_comparison.json",
+      "question": "Que proveedores que inicaron sus actividades en febrero del 2020 han formado mas ordenes de servicio, quiero el top 3 ordenados por la cantidad de ordenes de servicio y el monto total ordenes de servicio.",
+      "ex_score": 0
+    },
+    {
+      "question_id": "intermediate_50",
+      "file": "050_intermediate_unified_comparison.json",
+      "question": "Contratos en soles del proveedor BBVA en 2018, quiero las columnas nombre_proveedor, entidad_contratante, tipo_contrato, objeto_contrato, fecha_inicio, moneda, monto",
+      "ex_score": 1
+    }
+  ]
+}
