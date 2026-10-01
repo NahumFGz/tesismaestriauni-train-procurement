@@ -54,7 +54,7 @@ db = init_sql_database_with_retries()
 
 # ── LLM y herramientas SQL ──────────────────────────────────────────────────
 
-llm = init_chat_model("anthropic:claude-sonnet-4-20250514", temperature=0.0)
+llm = init_chat_model("anthropic:claude-sonnet-4-5", temperature=0.0)
 
 _toolkit = SQLDatabaseToolkit(db=db, llm=llm)
 _tools = _toolkit.get_tools()

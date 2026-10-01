@@ -49,7 +49,7 @@ password = os.getenv("POSTGRES_PASSWORD")
 db = init_sql_database_with_retries()
 
 # ── LLM y tools SQL ──────────────────────────────────────────────────────────
-llm = init_chat_model("anthropic:claude-sonnet-4-20250514", temperature=0.0)
+llm = init_chat_model("anthropic:claude-sonnet-4-5", temperature=0.0)
 toolkit = SQLDatabaseToolkit(db=db, llm=llm)
 tools = toolkit.get_tools()
 
